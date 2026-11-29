@@ -1,0 +1,16 @@
+name: Low-Health-Vignette
+version: '${project.version}'
+main: com.github.fantabe.lowhealthvignette.LowHealthVignette
+api-version: '1.21.4'
+description: '제작자:환타비'
+
+commands:
+  low-health-vignette:
+    description: 저체력 화면 효과 설정을 다시 읽습니다.
+    usage: /<command> reload
+    permission: low-health-vignette.reload
+
+permissions:
+  low-health-vignette.reload:
+    description: 저체력 화면 효과 설정을 다시 읽을 수 있습니다.
+    default: op
