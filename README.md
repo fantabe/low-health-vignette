@@ -6,9 +6,9 @@
 - 체력이 2 HP(하트 1칸) 이하일 때 가장 진합니다. 설정한 시작점이 2 HP 이하이면 시작점의 절반에서 가장 진해집니다.
 - 체력이 회복되면 색이 옅어지고 시작점까지 회복하면 사라집니다.
 
-## 설치와 지원 버전
+## 설치와 설정
 
-릴리스의 JAR를 서버 `plugins` 폴더에 넣고 Paper를 기동합니다. 생성된 `plugins/Low-Health-Vignette/config.yml`에서 아래 값을 바꿀 수 있습니다.
+[최신 릴리스](https://github.com/fantabe/low-health-vignette/releases/latest)의 JAR를 서버 `plugins` 폴더에 넣고 Paper를 기동합니다. 생성된 `plugins/Low-Health-Vignette/config.yml`에서 아래 값을 바꿀 수 있습니다.
 
 | 설정 | 기본값 | 범위 |
 | --- | ---: | --- |
@@ -17,7 +17,20 @@
 
 `/low-health-vignette reload`로 설정을 다시 읽습니다. 콘솔 또는 `low-health-vignette.reload` 권한이 필요하며 기본 권한은 OP입니다.
 
-컴파일 기준은 Paper 1.21.4 API와 Java 21입니다. 지원 대상은 Paper 1.21.4~1.21.11(Java 21)과 Paper 26.1~26.3(Java 25)입니다.
+## 지원 버전
+
+두 버전대에서 같은 JAR를 사용할 수 있습니다.
+
+| 마인크래프트 버전 (Paper) | 서버 Java |
+| --- | --- |
+| 1.21.4~1.21.11 | Java 21 |
+| 26.1~26.3 | Java 25 |
+
+**직접 검증한 조합**은 Paper 1.21.4(Java 21)와 Paper 26.3(Java 25)입니다.
+
+## 빌드
+
+컴파일 기준은 Paper 1.21.4 API와 Java 21입니다.
 
 ```sh
 mvn clean package
